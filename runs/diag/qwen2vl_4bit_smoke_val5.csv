@@ -1,0 +1,6 @@
+filename,gt,raw,confidence,beams,cands,raw_in_lexicon,nearest_norm,nearest_dist,nearest2_dist,error
+P1116.jpg,Dexter,,0.38165610724152127,"[["""", -0.9632353186607361]]",[],False,,-1,-1,
+P1117.jpg,Clavusef 500,The image shows a piece of clothing with a design that includes a pattern of a,0.35344778535592025,"[[""The image shows a piece of clothing with a design that includes a pattern of a"", -1.0400195121765137]]",[],False,bactrocin ointment,66,67,
+P1118.jpg,m-lucas 10,"This image is a photograph of a piece of clothing, specifically a pair of trousers",0.48249099334645845,"[[""This image is a photograph of a piece of clothing, specifically a pair of trousers"", -0.7287930250167847]]",[],False,voltalin suppository,70,71,
+P1120.jpg,Delfian,The image shows a pair of scissors with a blue background.,0.5049496782828572,"[[""The image shows a pair of scissors with a blue background."", -0.6832965016365051]]",[],False,hot compression,48,48,
+P1121.jpg,uliv,The image shows a blue background with a white line running diagonally across it.,0.46008736883045015,"[[""The image shows a blue background with a white line running diagonally across it."", -0.7763388752937317]]",[],False,bactrocin ointment,69,69,
