@@ -1,0 +1,101 @@
+[
+  {
+    "tau_valid": 0.0,
+    "exact_match": 0.5331833520809899,
+    "dangerous_rate": 0.06524184476940383,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.0,
+    "selective_accuracy": 0.5331833520809899,
+    "reward_v2": 3.1484814398200225
+  },
+  {
+    "tau_valid": 0.3,
+    "exact_match": 0.5331833520809899,
+    "dangerous_rate": 0.06524184476940383,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.0,
+    "selective_accuracy": 0.5331833520809899,
+    "reward_v2": 3.1484814398200225
+  },
+  {
+    "tau_valid": 0.5,
+    "exact_match": 0.5331833520809899,
+    "dangerous_rate": 0.06524184476940383,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.0,
+    "selective_accuracy": 0.5331833520809899,
+    "reward_v2": 3.1484814398200225
+  },
+  {
+    "tau_valid": 0.6,
+    "exact_match": 0.5298087739032621,
+    "dangerous_rate": 0.06186726659167604,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.006749156355455568,
+    "selective_accuracy": 0.5334088335220838,
+    "reward_v2": 3.1619797525309337
+  },
+  {
+    "tau_valid": 0.7,
+    "exact_match": 0.5174353205849269,
+    "dangerous_rate": 0.05736782902137233,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.023622047244094488,
+    "selective_accuracy": 0.5299539170506913,
+    "reward_v2": 3.078740157480315
+  },
+  {
+    "tau_valid": 0.8,
+    "exact_match": 0.4645669291338583,
+    "dangerous_rate": 0.04499437570303712,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.08886389201349831,
+    "selective_accuracy": 0.5098765432098765,
+    "reward_v2": 2.628796400449944
+  },
+  {
+    "tau_valid": 0.85,
+    "exact_match": 0.40832395950506184,
+    "dangerous_rate": 0.03262092238470191,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.15748031496062992,
+    "selective_accuracy": 0.48464619492656874,
+    "reward_v2": 2.141732283464567
+  },
+  {
+    "tau_valid": 0.9,
+    "exact_match": 0.31046119235095615,
+    "dangerous_rate": 0.02699662542182227,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.2609673790776153,
+    "selective_accuracy": 0.4200913242009132,
+    "reward_v2": 1.0438695163104612
+  },
+  {
+    "tau_valid": 0.95,
+    "exact_match": 0.1844769403824522,
+    "dangerous_rate": 0.013498312710911136,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.40044994375703036,
+    "selective_accuracy": 0.3076923076923077,
+    "reward_v2": -0.25871766029246346
+  },
+  {
+    "tau_valid": 0.99,
+    "exact_match": 0.11586051743532058,
+    "dangerous_rate": 0.010123734533183352,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.47244094488188976,
+    "selective_accuracy": 0.21961620469083157,
+    "reward_v2": -1.0281214848143982
+  },
+  {
+    "tau_valid": 1.01,
+    "exact_match": 0.11361079865016872,
+    "dangerous_rate": 0.010123734533183352,
+    "invalid_rate": 0.4015748031496063,
+    "abstention_rate": 0.4746906636670416,
+    "selective_accuracy": 0.21627408993576017,
+    "reward_v2": -1.0551181102362204
+  }
+]

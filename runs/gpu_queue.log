@@ -1,0 +1,37 @@
+[16:53:09] START trocrft_bench
+[17:00:03] END trocrft_bench exit=0
+[17:00:03] START trocrft_eval
+[17:00:14] END trocrft_eval exit=0
+[17:00:14] START ablation_none
+[17:02:41] END ablation_none exit=0
+[17:02:41] START ablation_gray
+[17:04:54] END ablation_gray exit=0
+[17:04:54] START ablation_autocontrast
+[17:06:39] END ablation_autocontrast exit=0
+[17:06:39] START ablation_inkcrop
+[17:08:24] END ablation_inkcrop exit=0
+[17:08:24] START ablation_binarize
+[17:10:06] END ablation_binarize exit=0
+[17:10:06] START ablation_denoise
+[17:11:53] END ablation_denoise exit=0
+[17:11:53] START crnn_train
+[17:29:05] END crnn_train exit=0
+[17:29:05] START crnn_bench
+[17:30:59] END crnn_bench exit=0
+[17:30:59] START crnn_eval
+[17:31:23] END crnn_eval exit=0
+[17:31:23] START florence_bench
+[17:40:30] END florence_bench exit=0
+[17:40:30] START florence_eval
+[17:41:02] END florence_eval exit=0
+[17:41:02] START qwen_smoke
+[17:43:53] END qwen_smoke exit=0
+[17:43:53] START qwen_bench
+[17:47:03] END qwen_bench exit=0
+[17:47:03] START qwen_eval
+[17:47:12] END qwen_eval exit=0
+[17:47:12] START aggregate
+[17:47:20] END aggregate exit=0
+[17:47:20] START ablation_report
+[17:47:27] END ablation_report exit=0
+[17:47:27] QUEUE DONE

@@ -1,0 +1,10 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:36<00:36, 36.66s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 17.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.05s/it]
+qwen2vl-2b_zs_gray_sub200:   0%|          | 0/200 [00:00<?, ?it/s]D:\TG December 2026\Biz tech analytics assignment\MedScript-Eval\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:590: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.01` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+D:\TG December 2026\Biz tech analytics assignment\MedScript-Eval\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:595: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.001` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+D:\TG December 2026\Biz tech analytics assignment\MedScript-Eval\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:612: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `1` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+From v4.47 onwards, when a model cache is to be returned, `generate` will return a `Cache` instance instead by default (as opposed to the legacy tuple of tuples format). If you want to keep returning the legacy format, please set `return_legacy_cache=True`.
+qwen2vl-2b_zs_gray_sub200:   0%|          | 1/200 [00:14<47:02, 14.19s/it]qwen2vl-2b_zs_gray_sub200:   1%|          | 2/200 [00:33<57:18, 17.36s/it]qwen2vl-2b_zs_gray_sub200:   2%|▏         | 3/200 [00:47<51:09, 15.58s/it]qwen2vl-2b_zs_gray_sub200:   2%|▏         | 4/200 [01:19<1:12:35, 22.22s/it]

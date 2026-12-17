@@ -1,0 +1,7 @@
+model,variant,n,exact_match,em_ci95,cer,dangerous_rate,ms_per_image
+trocr-small-ft,gray,889,0.5242,0.491-0.557,0.1751,0.0641,123.3000
+trocr-small-ft,autocontrast,889,0.5231,0.490-0.556,0.1757,0.0641,93.0000
+trocr-small-ft,denoise,889,0.5231,0.490-0.556,0.1736,0.0641,93.2000
+trocr-small-ft,none,889,0.5231,0.490-0.556,0.1751,0.0641,136.5000
+trocr-small-ft,binarize,889,0.5062,0.473-0.539,0.1819,0.0652,92.2000
+trocr-small-ft,inkcrop,889,0.4871,0.454-0.520,0.1921,0.0675,91.8000
