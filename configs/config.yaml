@@ -1,0 +1,30 @@
+# MedScript-Eval base configuration. Paths are relative to the repository root
+# unless absolute. Environment overrides: MEDSCRIPT_DATA_DIR, MEDSCRIPT_MODEL_DIR.
+seed: 1234
+
+paths:
+  data_dir: ../Dataset            # contains Train_Set/, Train_Label.csv, Test_Set_500/
+  train_images: Train_Set         # relative to data_dir
+  train_labels: Train_Label.csv   # relative to data_dir
+  test_images: Test_Set_500       # relative to data_dir (labels are NOT used)
+  model_dir: models               # local checkpoints (git-ignored)
+  lexicon: data/medicine_names.txt
+  splits: data/splits.csv
+  runs: runs                      # raw experiment outputs (git-ignored except summaries)
+
+split:
+  strategy: contiguous_id_block   # mirrors the official test split (earlier ID block)
+  val_fraction: 0.20
+  near_dup_hamming: 10            # dHash-256 Hamming threshold for grouping near-duplicates
+
+inference:
+  selected_model: trocr_ft        # see configs/experiment.yaml for candidates
+  checkpoint: models/medscript-trocr   # path to the fine-tuned checkpoint used by predict.py
+  # Where to fetch the released checkpoint. predict.py downloads it ONLY if the folder above
+  # has no model (one time, logged); --offline forbids it. null = never download.
+  weights_url: null          # zip of the checkpoint folder: a Drive share link or a release asset URL
+  weights_repo: null         # alternatively a Hugging Face model repo id
+  weights_revision: null
+  batch_size: 1                   # GTX 1650 / CPU friendly default
+  num_beams: 5
+  device: auto                    # auto | cpu | cuda

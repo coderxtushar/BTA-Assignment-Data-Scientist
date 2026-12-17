@@ -1,0 +1,30 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# data & weights (not redistributable / too large) - see README "Dataset preparation"
+Dataset/
+data/*.jpg
+models/
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# raw experiment outputs (large); summaries live in reports/
+runs/*/predictions.csv
+runs/*/decoded_oof.csv
+runs/smoke*/
+
+# local outputs
+/preds.csv
+*.zip
+.ipynb_checkpoints/
+
+# contact sheets contain crops of the dataset images (not redistributable);
+# regenerate with: python experiments/contact_sheet.py
+reports/audit/figures/

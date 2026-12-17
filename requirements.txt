@@ -1,0 +1,22 @@
+# Inference + evaluation + RL environment. Python 3.10-3.12.
+# PyTorch: install the build matching your hardware FIRST, e.g.
+#   CPU only : pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+#   CUDA 12.4: pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.46.3
+tokenizers==0.20.3
+sentencepiece==0.2.0
+protobuf==5.28.3
+safetensors==0.4.5
+huggingface_hub==0.26.2
+numpy==1.26.4
+pandas==2.2.3
+pillow==11.0.0
+opencv-python-headless==4.10.0.84
+rapidfuzz==3.10.1
+scikit-learn==1.5.2
+pyyaml==6.0.2
+tqdm==4.67.1
+gymnasium==1.0.0
+pytest==8.3.4
