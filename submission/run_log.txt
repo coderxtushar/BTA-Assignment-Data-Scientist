@@ -1,0 +1,15 @@
+$ python predict.py --images ../Dataset/Test_Set_500 --lexicon data/medicine_names.txt --out submission/preds.csv
+INFO lexicon: 1142 names from data\medicine_names.txt
+INFO images: 486 | device: cuda | checkpoint: D:\TG December 2026\Biz tech analytics assignment\MedScript-Eval\models\medscript-trocr
+INFO decoding operating point: safety_weighted | abstention on
+INFO 50/486 images (0.25s/img)
+INFO 100/486 images (0.22s/img)
+INFO 150/486 images (0.22s/img)
+INFO 200/486 images (0.21s/img)
+INFO 250/486 images (0.21s/img)
+INFO 300/486 images (0.20s/img)
+INFO 350/486 images (0.20s/img)
+INFO 400/486 images (0.20s/img)
+INFO 450/486 images (0.20s/img)
+INFO 486/486 images (0.20s/img)
+INFO wrote submission\preds.csv: 486 rows, 111 empty (abstain/unreadable)

@@ -1,0 +1,19 @@
+[19:16:40] freeze
+[19:16:42] predict (exact command)
+[19:18:36] predict --operating-point raw
+[19:20:31] predict --operating-point reward_v2
+[19:22:27] predict --operating-point safety_weighted_threshold
+[19:24:17] validate
+submission/preds.csv: OK: 486 rows, 111 empty predictions (abstentions/unreadable)
+submission/alternatives/preds_raw.csv: OK: 486 rows, 0 empty predictions (abstentions/unreadable)
+submission/alternatives/preds_reward_v2.csv: OK: 486 rows, 44 empty predictions (abstentions/unreadable)
+submission/alternatives/preds_threshold.csv: OK: 486 rows, 135 empty predictions (abstentions/unreadable)
+[19:24:22] integrity manifest
+wrote D:\TG December 2026\Biz tech analytics assignment\MedScript-Eval\reports\integrity_manifest.json
+OK
+[19:24:23] one-time held-out score
+heldout exit=0
+[19:24:25] tests
+..........................................................               [100%]
+58 passed in 27.09s
+[19:24:54] FINALIZE DONE

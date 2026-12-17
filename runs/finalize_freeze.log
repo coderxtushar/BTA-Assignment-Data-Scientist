@@ -1,0 +1,104 @@
+{
+  "default": "safety_weighted",
+  "operating_points": {
+    "safety_weighted": {
+      "type": "linear_selector",
+      "w": [
+        19.770595094746866,
+        9.38702243361987,
+        2.9111285453267066,
+        -0.46884102434762936,
+        -17.85359914878825,
+        -9.515846789241797,
+        -15.184107890657403
+      ],
+      "v": [
+        -25.5005053434878,
+        -3.1027570669387288,
+        -30.97195914897143,
+        -2.3640929169731932
+      ],
+      "b": 2.9834262673264544,
+      "trained_on": "validation block of run 'trocr-small-ft_gray' (n=889)",
+      "objective": "v3_safety_weighted",
+      "training": "full-information expected gradient (cost-sensitive)",
+      "epochs": 40,
+      "seed": 0,
+      "final_train_reward": 2.0366,
+      "feature_spec": "rl.environment.episode_observation"
+    },
+    "safety_weighted_threshold": {
+      "snap_margin": 0.0,
+      "abstain_threshold": 0.25,
+      "calibrator_coef": [
+        2.6209660773651127,
+        0.8517749885204513,
+        -0.2685846868453383,
+        0.10220419067532752,
+        -0.1308416343312512,
+        2.4808013294441147,
+        0.38195750587577715
+      ],
+      "calibrator_intercept": -1.3368683343751708,
+      "abstain_threshold_valid": 0.8
+    },
+    "raw": {
+      "snap_margin": -Infinity,
+      "abstain_threshold": 0.0,
+      "calibrator_coef": null,
+      "calibrator_intercept": 0.0,
+      "abstain_threshold_valid": null
+    },
+    "reward_v2": {
+      "snap_margin": 0.75,
+      "abstain_threshold": 0.2,
+      "calibrator_coef": [
+        2.6333588012933076,
+        0.7641807287057272,
+        -0.26739776630289824,
+        0.09846606067929416,
+        -0.23060009603181153,
+        0.5803777467361566,
+        1.7809575782403926
+      ],
+      "calibrator_intercept": -0.8531350168156494,
+      "abstain_threshold_valid": 0.45
+    }
+  },
+  "policy": {
+    "type": "linear_selector",
+    "w": [
+      19.770595094746866,
+      9.38702243361987,
+      2.9111285453267066,
+      -0.46884102434762936,
+      -17.85359914878825,
+      -9.515846789241797,
+      -15.184107890657403
+    ],
+    "v": [
+      -25.5005053434878,
+      -3.1027570669387288,
+      -30.97195914897143,
+      -2.3640929169731932
+    ],
+    "b": 2.9834262673264544,
+    "trained_on": "validation block of run 'trocr-small-ft_gray' (n=889)",
+    "objective": "v3_safety_weighted",
+    "training": "full-information expected gradient (cost-sensitive)",
+    "epochs": 40,
+    "seed": 0,
+    "final_train_reward": 2.0366,
+    "feature_spec": "rl.environment.episode_observation"
+  },
+  "provenance": {
+    "fit_on": "validation block (n=889) outputs of run 'trocr-small-ft_gray'",
+    "objective": "v2_hardened",
+    "source_checkpoint": "models\\trocr-small-ft-all",
+    "frozen_at": "2026-12-17T19:16:42",
+    "weights_sha256": {
+      "model.safetensors": "7b2f3311ee56434f9440aaeaa625966aba8492649ff2ef5bd732b65e4aa7f271"
+    },
+    "note": "thresholds never tuned on test data"
+  }
+}
