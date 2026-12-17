@@ -36,11 +36,13 @@ def protected_files() -> dict[str, Path]:
 
 
 def sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 16), b""):
-            h.update(chunk)
-    return h.hexdigest()
+    """SHA-256 of the file with CRLF normalised to LF.
+
+    Protected files are all text. Normalising line endings makes the manifest identical
+    on Windows (where Python writes CRLF) and on any checkout (git stores LF), while any
+    change to the content itself is still detected.
+    """
+    return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def build(files: dict[str, Path]) -> dict[str, str]:

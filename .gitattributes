@@ -1,0 +1,8 @@
+# Same bytes on every OS, so the SHA-256 checks in README / integrity manifest hold everywhere.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.safetensors binary
+*.pt binary
