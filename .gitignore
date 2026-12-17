@@ -17,6 +17,13 @@ models/
 
 # raw experiment outputs (large); summaries live in reports/
 runs/*/predictions.csv
+# ...except the cached per-image outputs of the 5 compared models: they let reviewers regenerate
+# every validation / decoding / reward / RL number on CPU (experiments/reproduce_reported.py)
+!runs/trocr-small-ft_gray/predictions.csv
+!runs/crnn_gray/predictions.csv
+!runs/trocr-small_zs_gray/predictions.csv
+!runs/trocr-base_zs_gray/predictions.csv
+!runs/florence2-base_zs_gray/predictions.csv
 runs/*/decoded_oof.csv
 runs/smoke*/
 
