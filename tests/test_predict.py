@@ -84,13 +84,21 @@ def test_predict_is_deterministic(tiny_ckpt, image_dir, lexicon, tmp_path):
 
 
 def test_missing_weights_fails_cleanly_without_network(image_dir, lexicon, tmp_path):
+    import yaml
+
     empty = tmp_path / "no_model"
     empty.mkdir()
-    for extra in ([], ["--offline"]):
+    cfg = yaml.safe_load((ROOT / "configs" / "config.yaml").read_text(encoding="utf-8"))
+    cfg["inference"].update({"weights_url": None, "weights_repo": None})   # no download source
+    cfg_path = tmp_path / "cfg.yaml"
+    cfg_path.write_text(yaml.safe_dump(cfg), encoding="utf-8")
+    runs = [["--config", str(cfg_path)],                                    # no source configured
+            ["--offline"]]                                                  # default config, download forbidden
+    for extra in runs:
         rc = predict.main(["--images", str(image_dir), "--lexicon", str(lexicon), "--out", str(tmp_path / "o.csv"),
                            "--checkpoint", str(empty), "--device", "cpu", *extra])
         assert rc == 3
-    assert not (tmp_path / "o.csv").exists()
+    assert not (tmp_path / "o.csv").exists() and not any(empty.iterdir())
 
 
 def test_weights_downloaded_from_zip_url_when_missing(tiny_ckpt, image_dir, lexicon, tmp_path):

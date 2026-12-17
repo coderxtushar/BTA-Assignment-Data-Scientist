@@ -22,7 +22,7 @@ inference:
   checkpoint: models/medscript-trocr   # path to the fine-tuned checkpoint used by predict.py
   # Where to fetch the released checkpoint. predict.py downloads it ONLY if the folder above
   # has no model (one time, logged); --offline forbids it. null = never download.
-  weights_url: null          # zip of the checkpoint folder: a Drive share link or a release asset URL
+  weights_url: https://github.com/coderxtushar/BTA-Assignment-Data-Scientist/releases/download/v1.0/medscript-trocr.zip
   weights_repo: null         # alternatively a Hugging Face model repo id
   weights_revision: null
   batch_size: 1                   # GTX 1650 / CPU friendly default

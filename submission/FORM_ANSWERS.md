@@ -5,7 +5,9 @@ Every number below comes from files in this repository; the source of each is in
 ---
 
 ## Link to preds.csv
-`<<PASTE PUBLIC LINK TO submission/preds.csv HERE>>`
+https://github.com/coderxtushar/BTA-Assignment-Data-Scientist/blob/main/submission/preds.csv
+
+Repository (code, `predict.py`, `requirements.txt`): https://github.com/coderxtushar/BTA-Assignment-Data-Scientist. The model weights are a release asset (`v1.0`), which `predict.py` downloads automatically on first run.
 
 (486 rows, `filename,prediction`; an empty prediction means the system abstained. Produced by
 `python predict.py --images Test_Set_500 --lexicon data/medicine_names.txt --out preds.csv`.)

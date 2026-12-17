@@ -126,10 +126,12 @@ pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorc
 pip install -r requirements.txt
 ```
 
-**Model weights.** These are not in git. The release is `dist/medscript-trocr.zip` (212 MB). Once its public
-link is set as `inference.weights_url` in `configs/config.yaml`, `predict.py` downloads and unpacks it automatically,
-once, and logs it, but only when `models/medscript-trocr/` is empty. A Drive share link works as-is, and
-`--offline` forbids the download. Otherwise put the released checkpoint folder at `models/medscript-trocr/`
+**Model weights.** These are not in git. They are published as the release asset
+[`v1.0/medscript-trocr.zip`](https://github.com/coderxtushar/BTA-Assignment-Data-Scientist/releases/tag/v1.0)
+(212 MB, SHA-256 `14821677…d8c5d9`), which is set as `inference.weights_url` in `configs/config.yaml`.
+**On a fresh clone, the first `predict.py` run downloads and unpacks it automatically**, once and logged, into
+`models/medscript-trocr/`. After that it runs fully offline. `--offline` forbids the download; alternatively, unzip
+the release into `models/` manually. Otherwise put the released checkpoint folder at `models/medscript-trocr/`
 (about 250 MB). It contains `model.safetensors`, the configuration, tokenizer and processor files,
 `decoding_policy.json` and `name_counts.json`. To rebuild it from public weights:
 ```bash
