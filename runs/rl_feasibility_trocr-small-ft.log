@@ -1,0 +1,11 @@
+n=889 ambiguous=400 correct_available=0.699
+policy                                       EM   dang    cov selAcc   R_v1   R_v2   R_v3 |  ambEM ambDang  ambR3
+1_base_ocr                                0.533  0.065  1.000  0.533   3.15   3.15   0.87 |  0.620   0.060   2.24
+2a_lexicon_decoding_no_abstain            0.548  0.098  1.000  0.548   2.95   2.95  -0.48 |  0.632   0.080   1.46
+2b_decoding_reward_v2_optimum             0.528  0.093  0.765  0.690   3.68   3.43   0.16 |  0.600   0.083   1.48
+2c_decoding_deployed_safety_weighted      0.407  0.044  0.582  0.700   3.44   2.77   1.24 |  0.487   0.043   2.18
+5_always_abstain                          0.000  0.000  0.000    nan   1.00  -1.10  -1.10 |  0.000   0.000  -1.29
+6_most_frequent_medicine                  0.000  1.000  1.000  0.000 -15.00 -15.00 -50.00 |  0.000   1.000 -50.00
+7_oracle_upper_bound                      0.699  0.000  0.699  1.000   7.29   7.29   7.29 |  0.762   0.000   7.86
+3_rl_reinforce_bandit                     0.351  0.035  0.446  0.792   3.36   2.44   1.20 |  0.429   0.036   1.93  (R_v3 sd 0.95)
+4_control_full_information                0.441  0.039  0.556  0.793   4.04   3.41   2.04 |  0.535   0.044   2.81  (R_v3 sd 0.05)

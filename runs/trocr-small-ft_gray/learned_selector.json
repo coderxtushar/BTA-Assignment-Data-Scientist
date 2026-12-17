@@ -1,0 +1,26 @@
+{
+  "type": "linear_selector",
+  "w": [
+    19.770595094746866,
+    9.38702243361987,
+    2.9111285453267066,
+    -0.46884102434762936,
+    -17.85359914878825,
+    -9.515846789241797,
+    -15.184107890657403
+  ],
+  "v": [
+    -25.5005053434878,
+    -3.1027570669387288,
+    -30.97195914897143,
+    -2.3640929169731932
+  ],
+  "b": 2.9834262673264544,
+  "trained_on": "validation block of run 'trocr-small-ft_gray' (n=889)",
+  "objective": "v3_safety_weighted",
+  "training": "full-information expected gradient (cost-sensitive)",
+  "epochs": 40,
+  "seed": 0,
+  "final_train_reward": 2.0366,
+  "feature_spec": "rl.environment.episode_observation"
+}

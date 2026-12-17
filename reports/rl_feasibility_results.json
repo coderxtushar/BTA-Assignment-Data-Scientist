@@ -1,0 +1,607 @@
+{
+  "tag": "trocr-small-ft_gray",
+  "n": 889,
+  "n_ambiguous": 400,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 40,
+  "training_reward": "v3_safety_weighted",
+  "correct_action_available_rate": 0.6985376827896513,
+  "results": {
+    "1_base_ocr": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.5331833520809899,
+        "dangerous_rate": 0.06524184476940383,
+        "invalid_rate": 0.4015748031496063,
+        "coverage": 1.0,
+        "selective_accuracy": 0.5331833520809899,
+        "reward_v1": 3.1484814398200225,
+        "reward_v2": 3.1484814398200225,
+        "reward_v3": 0.8650168728908887
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.62,
+        "dangerous_rate": 0.06,
+        "invalid_rate": 0.32,
+        "coverage": 1.0,
+        "selective_accuracy": 0.62,
+        "reward_v1": 4.34,
+        "reward_v2": 4.34,
+        "reward_v3": 2.24
+      }
+    },
+    "2a_lexicon_decoding_no_abstain": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.547806524184477,
+        "dangerous_rate": 0.09786276715410573,
+        "invalid_rate": 0.3543307086614173,
+        "coverage": 1.0,
+        "selective_accuracy": 0.547806524184477,
+        "reward_v1": 2.9471316085489314,
+        "reward_v2": 2.9471316085489314,
+        "reward_v3": -0.4780652418447694
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.6325,
+        "dangerous_rate": 0.08,
+        "invalid_rate": 0.2875,
+        "coverage": 1.0,
+        "selective_accuracy": 0.6325,
+        "reward_v1": 4.2625,
+        "reward_v2": 4.2625,
+        "reward_v3": 1.4625
+      }
+    },
+    "2b_decoding_reward_v2_optimum": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.5275590551181102,
+        "dangerous_rate": 0.09336332958380203,
+        "invalid_rate": 0.1439820022497188,
+        "coverage": 0.7649043869516311,
+        "selective_accuracy": 0.6897058823529412,
+        "reward_v1": 3.6782902137232845,
+        "reward_v2": 3.425196850393701,
+        "reward_v3": 0.15748031496062992
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.6,
+        "dangerous_rate": 0.0825,
+        "invalid_rate": 0.1325,
+        "coverage": 0.815,
+        "selective_accuracy": 0.7361963190184049,
+        "reward_v1": 4.55,
+        "reward_v2": 4.37,
+        "reward_v3": 1.4825
+      }
+    },
+    "2c_decoding_deployed_safety_weighted": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.40719910011248595,
+        "dangerous_rate": 0.043869516310461196,
+        "invalid_rate": 0.13048368953880765,
+        "coverage": 0.5815523059617548,
+        "selective_accuracy": 0.7001934235976789,
+        "reward_v1": 3.440944881889764,
+        "reward_v2": 2.7727784026996627,
+        "reward_v3": 1.2373453318335208
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.4875,
+        "dangerous_rate": 0.0425,
+        "invalid_rate": 0.105,
+        "coverage": 0.635,
+        "selective_accuracy": 0.7677165354330708,
+        "reward_v1": 4.2875,
+        "reward_v2": 3.665,
+        "reward_v3": 2.1775
+      }
+    },
+    "5_always_abstain": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.0,
+        "dangerous_rate": 0.0,
+        "invalid_rate": 0.0,
+        "coverage": 0.0,
+        "selective_accuracy": NaN,
+        "reward_v1": 1.0,
+        "reward_v2": -1.095613048368954,
+        "reward_v3": -1.095613048368954
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.0,
+        "dangerous_rate": 0.0,
+        "invalid_rate": 0.0,
+        "coverage": 0.0,
+        "selective_accuracy": NaN,
+        "reward_v1": 1.0,
+        "reward_v2": -1.2875,
+        "reward_v3": -1.2875
+      }
+    },
+    "6_most_frequent_medicine": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.0,
+        "dangerous_rate": 1.0,
+        "invalid_rate": 0.0,
+        "coverage": 1.0,
+        "selective_accuracy": 0.0,
+        "reward_v1": -15.0,
+        "reward_v2": -15.0,
+        "reward_v3": -50.0
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.0,
+        "dangerous_rate": 1.0,
+        "invalid_rate": 0.0,
+        "coverage": 1.0,
+        "selective_accuracy": 0.0,
+        "reward_v1": -15.0,
+        "reward_v2": -15.0,
+        "reward_v3": -50.0
+      }
+    },
+    "7_oracle_upper_bound": {
+      "all": {
+        "n": 889,
+        "exact_match": 0.6985376827896513,
+        "dangerous_rate": 0.0,
+        "invalid_rate": 0.0,
+        "coverage": 0.6985376827896513,
+        "selective_accuracy": 1.0,
+        "reward_v1": 7.286839145106861,
+        "reward_v2": 7.286839145106861,
+        "reward_v3": 7.286839145106861
+      },
+      "ambiguous": {
+        "n": 400,
+        "exact_match": 0.7625,
+        "dangerous_rate": 0.0,
+        "invalid_rate": 0.0,
+        "coverage": 0.7625,
+        "selective_accuracy": 1.0,
+        "reward_v1": 7.8625,
+        "reward_v2": 7.8625,
+        "reward_v3": 7.8625
+      }
+    },
+    "3_rl_reinforce_bandit": {
+      "all": {
+        "n": 889.0,
+        "exact_match": 0.35118110236220473,
+        "dangerous_rate": 0.035320584926884134,
+        "invalid_rate": 0.05961754780652419,
+        "coverage": 0.446119235095613,
+        "selective_accuracy": 0.7918281704022949,
+        "reward_v1": 3.3570303712035994,
+        "reward_v2": 2.435095613048369,
+        "reward_v3": 1.198875140607424
+      },
+      "all_std": {
+        "n": 0.0,
+        "exact_match": 0.12370466967567616,
+        "dangerous_rate": 0.00997516277948048,
+        "invalid_rate": 0.03050837663979452,
+        "coverage": 0.16287653266896518,
+        "selective_accuracy": 0.01820844331270152,
+        "reward_v1": 0.8468876846169556,
+        "reward_v2": 1.2679749971826617,
+        "reward_v3": 0.9479804569302305
+      },
+      "ambiguous": {
+        "n": 400.0,
+        "exact_match": 0.42899999999999994,
+        "dangerous_rate": 0.0365,
+        "invalid_rate": 0.043500000000000004,
+        "coverage": 0.509,
+        "selective_accuracy": 0.8529085269181061,
+        "reward_v1": 4.103,
+        "reward_v2": 3.2090000000000005,
+        "reward_v3": 1.9314999999999998
+      },
+      "ambiguous_std": {
+        "n": 0.0,
+        "exact_match": 0.15138196722199113,
+        "dangerous_rate": 0.013095800853708792,
+        "invalid_rate": 0.028000000000000004,
+        "coverage": 0.19149151417229954,
+        "selective_accuracy": 0.028343520083688338,
+        "reward_v1": 1.0506038739696326,
+        "reward_v2": 1.5527247019352788,
+        "reward_v3": 1.110410509676489
+      },
+      "per_seed": [
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.43532058492688414,
+            "dangerous_rate": 0.03937007874015748,
+            "invalid_rate": 0.06411698537682789,
+            "coverage": 0.5388076490438695,
+            "selective_accuracy": 0.8079331941544885,
+            "reward_v1": 4.031496062992126,
+            "reward_v2": 3.373453318335208,
+            "reward_v3": 1.9955005624296962
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.5325,
+            "dangerous_rate": 0.0425,
+            "invalid_rate": 0.05,
+            "coverage": 0.625,
+            "selective_accuracy": 0.852,
+            "reward_v1": 4.9125,
+            "reward_v2": 4.3425,
+            "reward_v3": 2.855
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.21372328458942633,
+            "dangerous_rate": 0.02699662542182227,
+            "invalid_rate": 0.02699662542182227,
+            "coverage": 0.2677165354330709,
+            "selective_accuracy": 0.7983193277310925,
+            "reward_v1": 2.3835770528683913,
+            "reward_v2": 0.9966254218222722,
+            "reward_v3": 0.05174353205849269
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.265,
+            "dangerous_rate": 0.025,
+            "invalid_rate": 0.0125,
+            "coverage": 0.3025,
+            "selective_accuracy": 0.8760330578512396,
+            "reward_v1": 2.935,
+            "reward_v2": 1.5025,
+            "reward_v3": 0.6275
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.18785151856017998,
+            "dangerous_rate": 0.021372328458942633,
+            "invalid_rate": 0.02249718785151856,
+            "coverage": 0.23172103487064116,
+            "selective_accuracy": 0.8106796116504854,
+            "reward_v1": 2.2587176602924632,
+            "reward_v2": 0.7772778402699663,
+            "reward_v3": 0.02924634420697413
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.225,
+            "dangerous_rate": 0.0175,
+            "invalid_rate": 0.01,
+            "coverage": 0.2525,
+            "selective_accuracy": 0.8910891089108911,
+            "reward_v1": 2.705,
+            "reward_v2": 1.13,
+            "reward_v3": 0.5175
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.4454443194600675,
+            "dangerous_rate": 0.03937007874015748,
+            "invalid_rate": 0.08661417322834646,
+            "coverage": 0.5714285714285714,
+            "selective_accuracy": 0.7795275590551181,
+            "reward_v1": 4.032620922384702,
+            "reward_v2": 3.435320584926884,
+            "reward_v3": 2.057367829021372
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.5475,
+            "dangerous_rate": 0.045,
+            "invalid_rate": 0.065,
+            "coverage": 0.6575,
+            "selective_accuracy": 0.8326996197718631,
+            "reward_v1": 4.9475,
+            "reward_v2": 4.4375,
+            "reward_v3": 2.8625
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.4735658042744657,
+            "dangerous_rate": 0.049493813273340834,
+            "invalid_rate": 0.09786276715410573,
+            "coverage": 0.6209223847019123,
+            "selective_accuracy": 0.7626811594202898,
+            "reward_v1": 4.078740157480315,
+            "reward_v2": 3.5928008998875143,
+            "reward_v3": 1.860517435320585
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.575,
+            "dangerous_rate": 0.0525,
+            "invalid_rate": 0.08,
+            "coverage": 0.7075,
+            "selective_accuracy": 0.8127208480565371,
+            "reward_v1": 5.015,
+            "reward_v2": 4.6325,
+            "reward_v3": 2.795
+          }
+        }
+      ]
+    },
+    "4_control_full_information": {
+      "all": {
+        "n": 889.0,
+        "exact_match": 0.4409448818897638,
+        "dangerous_rate": 0.039145106861642284,
+        "invalid_rate": 0.07626546681664792,
+        "coverage": 0.556355455568054,
+        "selective_accuracy": 0.7928203881372274,
+        "reward_v1": 4.037120359955006,
+        "reward_v2": 3.413498312710911,
+        "reward_v3": 2.043419572553431
+      },
+      "all_std": {
+        "n": 0.0,
+        "exact_match": 0.007427479873664431,
+        "dangerous_rate": 0.0014922946188325773,
+        "invalid_rate": 0.0074410957968689476,
+        "coverage": 0.015773721613460596,
+        "selective_accuracy": 0.00927881757352775,
+        "reward_v1": 0.021776998947725733,
+        "reward_v2": 0.05790830341757906,
+        "reward_v3": 0.045272481361008865
+      },
+      "ambiguous": {
+        "n": 400.0,
+        "exact_match": 0.5345000000000001,
+        "dangerous_rate": 0.043500000000000004,
+        "invalid_rate": 0.056999999999999995,
+        "coverage": 0.635,
+        "selective_accuracy": 0.84192801532805,
+        "reward_v1": 4.8865,
+        "reward_v2": 4.3315,
+        "reward_v3": 2.809
+      },
+      "ambiguous_std": {
+        "n": 0.0,
+        "exact_match": 0.007810249675906679,
+        "dangerous_rate": 0.0019999999999999987,
+        "invalid_rate": 0.007314369419163897,
+        "coverage": 0.015165750888103116,
+        "selective_accuracy": 0.008728743134364808,
+        "reward_v1": 0.02487971060924942,
+        "reward_v2": 0.06443213483969014,
+        "reward_v3": 0.05425863986500215
+      },
+      "per_seed": [
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.4431946006749156,
+            "dangerous_rate": 0.03824521934758155,
+            "invalid_rate": 0.08098987626546682,
+            "coverage": 0.562429696287964,
+            "selective_accuracy": 0.788,
+            "reward_v1": 4.052868391451069,
+            "reward_v2": 3.4454443194600675,
+            "reward_v3": 2.1068616422947133
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.535,
+            "dangerous_rate": 0.0425,
+            "invalid_rate": 0.0625,
+            "coverage": 0.64,
+            "selective_accuracy": 0.8359375,
+            "reward_v1": 4.885,
+            "reward_v2": 4.345,
+            "reward_v3": 2.8575
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.45106861642294716,
+            "dangerous_rate": 0.04161979752530934,
+            "invalid_rate": 0.08548931383577053,
+            "coverage": 0.578177727784027,
+            "selective_accuracy": 0.7801556420233463,
+            "reward_v1": 4.0517435320584925,
+            "reward_v2": 3.4780652418447695,
+            "reward_v3": 2.0213723284589427
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.545,
+            "dangerous_rate": 0.045,
+            "invalid_rate": 0.065,
+            "coverage": 0.655,
+            "selective_accuracy": 0.8320610687022901,
+            "reward_v1": 4.925,
+            "reward_v2": 4.4225,
+            "reward_v3": 2.8475
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.4341957255343082,
+            "dangerous_rate": 0.03937007874015748,
+            "invalid_rate": 0.06636670416197975,
+            "coverage": 0.5399325084364455,
+            "selective_accuracy": 0.8041666666666667,
+            "reward_v1": 4.012373453318335,
+            "reward_v2": 3.354330708661417,
+            "reward_v3": 1.9763779527559056
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.53,
+            "dangerous_rate": 0.045,
+            "invalid_rate": 0.045,
+            "coverage": 0.62,
+            "selective_accuracy": 0.8548387096774194,
+            "reward_v1": 4.87,
+            "reward_v2": 4.285,
+            "reward_v3": 2.71
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.43082114735658045,
+            "dangerous_rate": 0.03712035995500562,
+            "invalid_rate": 0.0686164229471316,
+            "coverage": 0.5365579302587177,
+            "selective_accuracy": 0.8029350104821803,
+            "reward_v1": 4.008998875140607,
+            "reward_v2": 3.3340832395950506,
+            "reward_v3": 2.034870641169854
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.5225,
+            "dangerous_rate": 0.04,
+            "invalid_rate": 0.0525,
+            "coverage": 0.615,
+            "selective_accuracy": 0.8495934959349594,
+            "reward_v1": 4.8525,
+            "reward_v2": 4.2375,
+            "reward_v3": 2.8375
+          }
+        },
+        {
+          "all": {
+            "n": 889,
+            "exact_match": 0.4454443194600675,
+            "dangerous_rate": 0.03937007874015748,
+            "invalid_rate": 0.0798650168728909,
+            "coverage": 0.5646794150731158,
+            "selective_accuracy": 0.7888446215139442,
+            "reward_v1": 4.059617547806524,
+            "reward_v2": 3.4555680539932507,
+            "reward_v3": 2.077615298087739
+          },
+          "ambiguous": {
+            "n": 400,
+            "exact_match": 0.54,
+            "dangerous_rate": 0.045,
+            "invalid_rate": 0.06,
+            "coverage": 0.645,
+            "selective_accuracy": 0.8372093023255814,
+            "reward_v1": 4.9,
+            "reward_v2": 4.3675,
+            "reward_v3": 2.7925
+          }
+        }
+      ]
+    }
+  },
+  "learning_curves_mean_train_reward": {
+    "3_rl_reinforce_bandit": [
+      -1.391,
+      -0.183,
+      0.359,
+      0.58,
+      0.534,
+      0.937,
+      1.052,
+      1.388,
+      1.332,
+      1.339,
+      1.418,
+      1.389,
+      1.373,
+      1.338,
+      1.398,
+      1.4,
+      1.376,
+      1.373,
+      1.39,
+      1.387,
+      1.311,
+      1.403,
+      1.403,
+      1.501,
+      1.54,
+      1.374,
+      1.389,
+      1.506,
+      1.443,
+      1.423,
+      1.493,
+      1.499,
+      1.461,
+      1.477,
+      1.455,
+      1.49,
+      1.41,
+      1.499,
+      1.454,
+      1.528
+    ],
+    "4_control_full_information": [
+      -0.35,
+      1.063,
+      1.239,
+      1.425,
+      1.514,
+      1.554,
+      1.564,
+      1.611,
+      1.664,
+      1.609,
+      1.654,
+      1.676,
+      1.668,
+      1.689,
+      1.71,
+      1.625,
+      1.694,
+      1.712,
+      1.711,
+      1.714,
+      1.727,
+      1.732,
+      1.771,
+      1.728,
+      1.744,
+      1.746,
+      1.846,
+      1.946,
+      1.985,
+      2.003,
+      1.967,
+      2.009,
+      2.017,
+      2.007,
+      2.046,
+      2.001,
+      1.978,
+      2.025,
+      2.059,
+      2.025
+    ]
+  }
+}
