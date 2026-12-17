@@ -1,0 +1,27 @@
+a,b,hamming,split_a,split_b,label_a,label_b
+P1330.jpg,P1549.jpg,7,train,train,Calboral Dx,Calboral Dx
+P2239.jpg,P2490.jpg,10,train,train,Calbo-D,Calboral-D
+P2244.jpg,P2745.jpg,0,train,train,Xyflo,Xyflo
+P2251.jpg,P2897.jpg,7,train,train,Calcor-D,Calcor-D
+P2272.jpg,P2940.jpg,8,train,train,Cef-B,Cef-3
+P2472.jpg,P2499.jpg,0,train,train,Pronex,Pronex
+P2478.jpg,P2500.jpg,0,train,train,Clavutil,Clavutil
+P2486.jpg,P2501.jpg,0,train,train,Nexe,Nexe
+P2495.jpg,P2502.jpg,0,train,train,Defalin,Defalin
+P2503.jpg,P2813.jpg,0,train,train,Nexe,Nexe
+P2504.jpg,P2830.jpg,0,train,train,Conit-XR,Conit XR
+P2505.jpg,P2859.jpg,0,train,train,Esprazo,Esprazo
+P2506.jpg,P2869.jpg,0,train,train,Nexum,Nexum
+P2507.jpg,P2877.jpg,0,train,train,Aristovit,Aristovit
+P2508.jpg,P2883.jpg,0,train,train,Neuro-B,Neuro-B
+P2509.jpg,P2884.jpg,0,train,train,Calboral-D,Calboral-D
+P2510.jpg,P2887.jpg,0,train,train,Xyril,Xyril
+P2511.jpg,P3000.jpg,0,train,train,Neuro-B,Neuro-B
+P2512.jpg,P3001.jpg,0,train,train,Geoton,Geoton
+P2513.jpg,P3002.jpg,0,train,train,Coralcal-D,Coralcal-D
+P2514.jpg,P3014.jpg,0,train,train,PG,PG
+P2515.jpg,P3016.jpg,0,train,train,Calcor-D,Calcor-D
+P2516.jpg,P3026.jpg,0,train,train,Calboral-D,Calboral-D
+P2517.jpg,P3046.jpg,0,train,train,Neuro-B,Neuro-B
+P2518.jpg,P3067.jpg,0,train,train,Calcor-D,Calcor-D
+P3151.jpg,P4143.jpg,9,train,train,Maxima,Maxima

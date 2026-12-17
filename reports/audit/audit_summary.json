@@ -1,0 +1,1056 @@
+{
+  "files_top_level": [
+    "Test_Label_500.csv",
+    "Test_Set_500",
+    "Train_Label.csv",
+    "Train_Set"
+  ],
+  "train_csv_columns": [
+    "Images",
+    "Text"
+  ],
+  "train_csv_rows": 4445,
+  "train_empty_labels": 0,
+  "train_duplicate_filename_rows": 0,
+  "labels_with_leading_trailing_ws": 0,
+  "labels_with_double_space": 1,
+  "train_images": 4445,
+  "test_images": 486,
+  "labels_without_image": [],
+  "images_without_label": [],
+  "corrupt_train": [],
+  "corrupt_test": [],
+  "train_test_filename_overlap": [],
+  "train_formats": {
+    "JPEG": 4445
+  },
+  "train_modes": {
+    "RGB": 4445
+  },
+  "train_width": {
+    "count": 4445.0,
+    "mean": 512.0,
+    "std": 0.0,
+    "min": 512.0,
+    "25%": 512.0,
+    "50%": 512.0,
+    "75%": 512.0,
+    "max": 512.0
+  },
+  "train_height": {
+    "count": 4445.0,
+    "mean": 512.0,
+    "std": 0.0,
+    "min": 512.0,
+    "25%": 512.0,
+    "50%": 512.0,
+    "75%": 512.0,
+    "max": 512.0
+  },
+  "train_aspect": {
+    "count": 4445.0,
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 1.0,
+    "75%": 1.0,
+    "max": 1.0
+  },
+  "train_unique_sizes": 1,
+  "train_top_sizes": [
+    [
+      512,
+      512,
+      4445
+    ]
+  ],
+  "train_mean_intensity": {
+    "count": 4445.0,
+    "mean": 230.8,
+    "std": 8.9,
+    "min": 144.4,
+    "25%": 225.4,
+    "50%": 231.5,
+    "75%": 237.2,
+    "max": 249.1
+  },
+  "train_laplacian_var": {
+    "count": 4445.0,
+    "mean": 1081.8,
+    "std": 618.8,
+    "min": 23.9,
+    "25%": 642.3,
+    "50%": 1055.7,
+    "75%": 1460.8,
+    "max": 4592.8
+  },
+  "train_chroma_mean": {
+    "count": 4445.0,
+    "mean": 0.55,
+    "std": 0.98,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.21,
+    "75%": 0.8,
+    "max": 28.25
+  },
+  "train_id_range": [
+    1116,
+    5578
+  ],
+  "test_formats": {
+    "JPEG": 486
+  },
+  "test_modes": {
+    "RGB": 486
+  },
+  "test_width": {
+    "count": 486.0,
+    "mean": 512.0,
+    "std": 0.0,
+    "min": 512.0,
+    "25%": 512.0,
+    "50%": 512.0,
+    "75%": 512.0,
+    "max": 512.0
+  },
+  "test_height": {
+    "count": 486.0,
+    "mean": 512.0,
+    "std": 0.0,
+    "min": 512.0,
+    "25%": 512.0,
+    "50%": 512.0,
+    "75%": 512.0,
+    "max": 512.0
+  },
+  "test_aspect": {
+    "count": 486.0,
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 1.0,
+    "75%": 1.0,
+    "max": 1.0
+  },
+  "test_unique_sizes": 1,
+  "test_top_sizes": [
+    [
+      512,
+      512,
+      486
+    ]
+  ],
+  "test_mean_intensity": {
+    "count": 486.0,
+    "mean": 234.2,
+    "std": 8.7,
+    "min": 205.3,
+    "25%": 229.0,
+    "50%": 235.8,
+    "75%": 241.0,
+    "max": 248.9
+  },
+  "test_laplacian_var": {
+    "count": 486.0,
+    "mean": 1164.8,
+    "std": 533.2,
+    "min": 131.2,
+    "25%": 798.1,
+    "50%": 1090.2,
+    "75%": 1452.7,
+    "max": 3933.7
+  },
+  "test_chroma_mean": {
+    "count": 486.0,
+    "mean": 0.02,
+    "std": 0.12,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 0.0,
+    "max": 1.76
+  },
+  "test_id_range": [
+    6,
+    1115
+  ],
+  "exact_dup_groups_train": [],
+  "exact_dup_groups_test": [],
+  "exact_dup_train_test_md5": 0,
+  "exact_dup_train_test_pairs": [],
+  "near_dup_pairs_total": 26,
+  "near_dup_pairs_by_split": [
+    [
+      "train",
+      "train",
+      26
+    ]
+  ],
+  "near_dup_train_pairs_same_label": 23,
+  "near_dup_train_pairs_diff_label": 3,
+  "unique_labels_raw": 1318,
+  "label_count_stats": {
+    "count": 1318.0,
+    "mean": 3.37,
+    "std": 8.08,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 1.0,
+    "75%": 2.0,
+    "max": 134.0
+  },
+  "label_count_hist": {
+    "1": 810,
+    "2": 193,
+    "3": 83,
+    "4": 37,
+    "5": 39,
+    "6": 29,
+    "7": 18,
+    "8": 8,
+    "9": 16,
+    "10": 13,
+    "11": 5,
+    "12": 9,
+    "13": 6,
+    "14": 4,
+    "15": 2,
+    "16": 4,
+    "17": 3,
+    "18": 3,
+    "19": 1,
+    "20": 3,
+    "21": 2,
+    "24": 1,
+    "25": 1,
+    "28": 1,
+    "29": 1,
+    "30": 2,
+    "32": 2,
+    "33": 2,
+    "34": 2,
+    "35": 1,
+    "36": 2,
+    "37": 1,
+    "39": 2,
+    "42": 1,
+    "45": 1,
+    "49": 1,
+    "50": 1,
+    "57": 1,
+    "60": 1,
+    "62": 1,
+    "66": 1,
+    "69": 1,
+    "85": 1,
+    "97": 1,
+    "134": 1
+  },
+  "top20_labels": {
+    "Tablet": 134,
+    "Napa": 97,
+    "Omeprazole": 85,
+    "Injection": 69,
+    "Neuro-B": 66,
+    "Dexter": 62,
+    "Diet": 60,
+    "Algin": 57,
+    "Ceftriaxone": 50,
+    "nexe": 49,
+    "Voltalin": 45,
+    "Rolac": 42,
+    "Capsule": 39,
+    "Emistat": 39,
+    "Calcor-D": 37,
+    "napa": 36,
+    "Nexe": 36,
+    "diet": 35,
+    "Neuroxen": 34,
+    "voltalin": 34
+  },
+  "singleton_labels": 810,
+  "unique_labels_normalized": 1142,
+  "normalization_collisions": {
+    "clacef": [
+      "Clacef",
+      "clacef"
+    ],
+    "domin": [
+      "Domin",
+      "domin"
+    ],
+    "calboral dx": [
+      "Calboral DX",
+      "Calboral Dx"
+    ],
+    "calboral": [
+      "Calboral",
+      "calboral"
+    ],
+    "xinc b": [
+      "Xinc B",
+      "xinc B",
+      "xinc b"
+    ],
+    "vildamet": [
+      "Vildamet",
+      "vildamet"
+    ],
+    "algin": [
+      "Algin",
+      "algin"
+    ],
+    "etorix": [
+      "Etorix",
+      "etorix"
+    ],
+    "cefotil plus": [
+      "Cefotil Plus",
+      "cefotil plus"
+    ],
+    "monas": [
+      "Monas",
+      "monas"
+    ],
+    "fenadin": [
+      "Fenadin",
+      "fenadin"
+    ],
+    "vigorex": [
+      "Vigorex",
+      "vigorex"
+    ],
+    "norium": [
+      "Norium",
+      "norium"
+    ],
+    "napa": [
+      "Napa",
+      "napa"
+    ],
+    "montene": [
+      "Montene",
+      "montene"
+    ],
+    "xinc": [
+      "Xinc",
+      "xinc"
+    ],
+    "clavusef": [
+      "Clavusef",
+      "clavusef"
+    ],
+    "don-a": [
+      "Don-A",
+      "don-a"
+    ],
+    "calboral-dx": [
+      "Calboral-DX",
+      "Calboral-Dx"
+    ],
+    "cap. esprazo": [
+      "Cap. Esprazo",
+      "cap. Esprazo"
+    ],
+    "tab. beklo": [
+      "TAB. BEKLO",
+      "Tab. Beklo"
+    ],
+    "cap. folzin": [
+      "Cap. Folzin",
+      "cap. Folzin"
+    ],
+    "actrapid": [
+      "Actrapid",
+      "actrapid"
+    ],
+    "maxrin": [
+      "Maxrin",
+      "maxrin"
+    ],
+    "beklo": [
+      "BEKLO",
+      "Beklo",
+      "beklo"
+    ],
+    "torax": [
+      "Torax",
+      "torax"
+    ],
+    "tab. nexum": [
+      "Tab.  NEXUM",
+      "Tab. Nexum"
+    ],
+    "nexum mups": [
+      "Nexum Mups",
+      "Nexum mups"
+    ],
+    "relenten": [
+      "Relenten",
+      "relenten"
+    ],
+    "vonocab": [
+      "Vonocab",
+      "vonocab"
+    ],
+    "maxpro": [
+      "MaxPro",
+      "Maxpro",
+      "maxpro"
+    ],
+    "hpr ds": [
+      "HPR DS",
+      "hpr ds"
+    ],
+    "arth a max": [
+      "Arth A Max",
+      "Arth A max"
+    ],
+    "avolac": [
+      "Avolac",
+      "avolac"
+    ],
+    "rosu": [
+      "Rosu",
+      "rosu"
+    ],
+    "neuro-b": [
+      "Neuro-B",
+      "neuro-b"
+    ],
+    "rupa": [
+      "Rupa",
+      "rupa"
+    ],
+    "n-max": [
+      "N-MAX",
+      "N-Max",
+      "N-max",
+      "n-max"
+    ],
+    "zimax": [
+      "Zimax",
+      "zimax"
+    ],
+    "xyril": [
+      "Xyril",
+      "xyril"
+    ],
+    "filmet": [
+      "Filmet",
+      "filmet"
+    ],
+    "tyclav": [
+      "Tyclav",
+      "tyclav"
+    ],
+    "asynta": [
+      "Asynta",
+      "asynta"
+    ],
+    "microgest": [
+      "Microgest",
+      "microgest"
+    ],
+    "ecosprin": [
+      "Ecosprin",
+      "ecosprin"
+    ],
+    "myolax": [
+      "Myolax",
+      "myolax"
+    ],
+    "rivotril": [
+      "Rivotril",
+      "rivotril"
+    ],
+    "napa extra": [
+      "Napa Extra",
+      "Napa extra"
+    ],
+    "ceevit": [
+      "Ceevit",
+      "ceevit"
+    ],
+    "nexe": [
+      "Nexe",
+      "nexe"
+    ],
+    "toradolin": [
+      "Toradolin",
+      "toradolin"
+    ],
+    "efodio": [
+      "Efodio",
+      "efodio"
+    ],
+    "voltalin": [
+      "Voltalin",
+      "voltalin"
+    ],
+    "todol": [
+      "Todol",
+      "todol"
+    ],
+    "clavutil": [
+      "Clavutil",
+      "clavutil"
+    ],
+    "mecol": [
+      "Mecol",
+      "mecol"
+    ],
+    "febustat": [
+      "Febustat",
+      "febustat"
+    ],
+    "tryptin": [
+      "Tryptin",
+      "tryptin"
+    ],
+    "pronex": [
+      "Pronex",
+      "pronex"
+    ],
+    "nexe-mups": [
+      "Nexe-Mups",
+      "Nexe-mups"
+    ],
+    "fexo": [
+      "Fexo",
+      "fexo"
+    ],
+    "rolac": [
+      "Rolac",
+      "rolac"
+    ],
+    "lecor": [
+      "Lecor",
+      "lecor"
+    ],
+    "normens": [
+      "Normens",
+      "normens"
+    ],
+    "ofran": [
+      "Ofran",
+      "ofran"
+    ],
+    "xyflo": [
+      "Xyflo",
+      "xyflo"
+    ],
+    "becobion": [
+      "Becobion",
+      "becobion"
+    ],
+    "motigut": [
+      "Motigut",
+      "motigut"
+    ],
+    "omidon": [
+      "Omidon",
+      "omidon"
+    ],
+    "doxiva": [
+      "Doxiva",
+      "doxiva"
+    ],
+    "tofen": [
+      "Tofen",
+      "tofen"
+    ],
+    "napa one": [
+      "Napa One",
+      "Napa one",
+      "napa one"
+    ],
+    "k2cal": [
+      "K2cal",
+      "k2cal"
+    ],
+    "axim cv": [
+      "Axim CV",
+      "axim cv"
+    ],
+    "fixgut": [
+      "Fixgut",
+      "fixgut"
+    ],
+    "lactomore": [
+      "Lactomore",
+      "lactomore"
+    ],
+    "nexe mups": [
+      "Nexe Mups",
+      "Nexe mups",
+      "nexe mups"
+    ],
+    "purisal": [
+      "Purisal",
+      "purisal"
+    ],
+    "microcef": [
+      "Microcef",
+      "microcef"
+    ],
+    "voxbone": [
+      "VoxBone",
+      "voxbone"
+    ],
+    "loba-g": [
+      "Loba-G",
+      "loba-g"
+    ],
+    "flux": [
+      "Flux",
+      "flux"
+    ],
+    "actilac": [
+      "Actilac",
+      "actilac"
+    ],
+    "cefaclav": [
+      "Cefaclav",
+      "cefaclav"
+    ],
+    "a-flux": [
+      "A-Flux",
+      "A-flux"
+    ],
+    "rotalac": [
+      "Rotalac",
+      "rotalac"
+    ],
+    "ligazid": [
+      "Ligazid",
+      "ligazid"
+    ],
+    "clonapex": [
+      "Clonapex",
+      "clonapex"
+    ],
+    "afix": [
+      "Afix",
+      "afix"
+    ],
+    "pronex mups": [
+      "Pronex Mups",
+      "pronex mups"
+    ],
+    "arlin": [
+      "Arlin",
+      "arlin"
+    ],
+    "texit": [
+      "Texit",
+      "texit"
+    ],
+    "phylopen": [
+      "Phylopen",
+      "phylopen"
+    ],
+    "finix": [
+      "Finix",
+      "finix"
+    ],
+    "roclav": [
+      "Roclav",
+      "roclav"
+    ],
+    "roxadex": [
+      "Roxadex",
+      "roxadex"
+    ],
+    "nalbun": [
+      "Nalbun",
+      "nalbun"
+    ],
+    "vergon": [
+      "Vergon",
+      "vergon"
+    ],
+    "bilaxe": [
+      "Bilaxe",
+      "bilaxe"
+    ],
+    "raditil": [
+      "Raditil",
+      "raditil"
+    ],
+    "indo": [
+      "Indo",
+      "indo"
+    ],
+    "esmax": [
+      "Esmax",
+      "esmax"
+    ],
+    "ace power": [
+      "Ace Power",
+      "Ace power"
+    ],
+    "vasco": [
+      "Vasco",
+      "vasco"
+    ],
+    "ambrox": [
+      "Ambrox",
+      "ambrox"
+    ],
+    "flubex": [
+      "Flubex",
+      "flubex"
+    ],
+    "moxigram": [
+      "Moxigram",
+      "moxigram"
+    ],
+    "loxodol": [
+      "Loxodol",
+      "loxodol"
+    ],
+    "xamic": [
+      "Xamic",
+      "xamic"
+    ],
+    "ferix-v": [
+      "Ferix-V",
+      "Ferix-v"
+    ],
+    "top": [
+      "Top",
+      "top"
+    ],
+    "alcet": [
+      "Alcet",
+      "alcet"
+    ],
+    "nervion": [
+      "Nervion",
+      "nervion"
+    ],
+    "kinate": [
+      "Kinate",
+      "kinate"
+    ],
+    "esoral": [
+      "Esoral",
+      "esoral"
+    ],
+    "oricef": [
+      "Oricef",
+      "oricef"
+    ],
+    "flamex": [
+      "Flamex",
+      "flamex"
+    ],
+    "flamyd": [
+      "Flamyd",
+      "flamyd"
+    ],
+    "remmo": [
+      "Remmo",
+      "remmo"
+    ],
+    "furoclav": [
+      "Furoclav",
+      "furoclav"
+    ],
+    "anadol": [
+      "Anadol",
+      "anadol"
+    ],
+    "glysup": [
+      "Glysup",
+      "glysup"
+    ],
+    "emistat": [
+      "Emistat",
+      "emistat"
+    ],
+    "naprox plus": [
+      "Naprox Plus",
+      "Naprox plus"
+    ],
+    "nucef-cv": [
+      "Nucef-CV",
+      "Nucef-cv"
+    ],
+    "amilin": [
+      "Amilin",
+      "amilin"
+    ],
+    "meropenem": [
+      "Meropenem",
+      "meropenem"
+    ],
+    "histacin": [
+      "Histacin",
+      "histacin"
+    ],
+    "reset": [
+      "Reset",
+      "reset"
+    ],
+    "ceftriaxone": [
+      "Ceftriaxone",
+      "ceftriaxone"
+    ],
+    "metro": [
+      "Metro",
+      "metro"
+    ],
+    "rtv": [
+      "RTV",
+      "rtv"
+    ],
+    "omeprazole": [
+      "Omeprazole",
+      "omeprazole"
+    ],
+    "lindac": [
+      "Lindac",
+      "lindac"
+    ],
+    "ketorolac": [
+      "Ketorolac",
+      "ketorolac"
+    ],
+    "emep": [
+      "Emep",
+      "emep"
+    ],
+    "renova": [
+      "Renova",
+      "renova"
+    ],
+    "fuclav": [
+      "Fuclav",
+      "fuclav"
+    ],
+    "abasaglar": [
+      "Abasaglar",
+      "abasaglar"
+    ],
+    "omep": [
+      "Omep",
+      "omep"
+    ],
+    "cetaclav": [
+      "Cetaclav",
+      "cetaclav"
+    ],
+    "nacl": [
+      "Nacl",
+      "nacl"
+    ],
+    "ascoson": [
+      "Ascoson",
+      "ascoson"
+    ],
+    "diabetic": [
+      "Diabetic",
+      "diabetic"
+    ],
+    "diet": [
+      "Diet",
+      "diet"
+    ],
+    "tab.": [
+      "Tab.",
+      "tab."
+    ],
+    "tab": [
+      "Tab",
+      "tab"
+    ],
+    "inj": [
+      "Inj",
+      "inj"
+    ],
+    "meropen": [
+      "Meropen",
+      "meropen"
+    ],
+    "kacin": [
+      "Kacin",
+      "kacin"
+    ],
+    "solupred": [
+      "Solupred",
+      "solupred"
+    ],
+    "fluclox": [
+      "Fluclox",
+      "fluclox"
+    ],
+    "flucloxacillin": [
+      "Flucloxacillin",
+      "flucloxacillin"
+    ],
+    "retinol": [
+      "Retinol",
+      "retinol"
+    ],
+    "cbc": [
+      "CBC",
+      "cbc"
+    ],
+    "cotson": [
+      "Cotson",
+      "cotson"
+    ],
+    "nebulization": [
+      "Nebulization",
+      "nebulization"
+    ],
+    "drop": [
+      "Drop",
+      "drop"
+    ],
+    "normal": [
+      "Normal",
+      "normal"
+    ],
+    "ceftazidime": [
+      "Ceftazidime",
+      "ceftazidime"
+    ],
+    "rbs": [
+      "RBS",
+      "rbs"
+    ],
+    "vancomycin": [
+      "Vancomycin",
+      "vancomycin"
+    ],
+    "nasal": [
+      "Nasal",
+      "nasal"
+    ],
+    "axim": [
+      "Axim",
+      "axim"
+    ],
+    "histal": [
+      "Histal",
+      "histal"
+    ],
+    "levofloxacin": [
+      "Levofloxacin",
+      "levofloxacin"
+    ],
+    "cosec": [
+      "Cosec",
+      "cosec"
+    ],
+    "antazol": [
+      "Antazol",
+      "antazol"
+    ],
+    "kefuclav": [
+      "Kefuclav",
+      "kefuclav"
+    ]
+  },
+  "label_length_stats": {
+    "count": 4445.0,
+    "mean": 6.86,
+    "std": 2.23,
+    "min": 2.0,
+    "25%": 5.0,
+    "50%": 7.0,
+    "75%": 8.0,
+    "max": 20.0
+  },
+  "labels_with_digits_frac": 0.0358,
+  "labels_multiword_frac": 0.1294,
+  "charset": " %()-./012345678:ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "charset_size": 69,
+  "train_id_gap_counts": {
+    "1": 4426,
+    "2": 18
+  },
+  "adjacent_same_label_rate": 0.0185,
+  "chance_same_label_rate": 0.0051,
+  "label_id_span_stats": {
+    "count": 1142.0,
+    "mean": 488.3,
+    "std": 967.3,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 491.8,
+    "max": 4436.0
+  },
+  "label_match_rate_at_id_offset": {
+    "1": 0.0183,
+    "2": 0.0353,
+    "3": 0.0242,
+    "4": 0.0355,
+    "5": 0.0341,
+    "6": 0.0373,
+    "7": 0.0357,
+    "8": 0.0342,
+    "9": 0.0407,
+    "10": 0.031,
+    "20": 0.0308,
+    "50": 0.0251,
+    "78": 0.0248,
+    "80": 0.0202,
+    "100": 0.0203,
+    "150": 0.022,
+    "200": 0.0168,
+    "250": 0.017,
+    "300": 0.0121,
+    "400": 0.0131,
+    "500": 0.0069
+  },
+  "top_offsets_label_match": [
+    [
+      9,
+      0.0407
+    ],
+    [
+      6,
+      0.0373
+    ],
+    [
+      24,
+      0.0372
+    ],
+    [
+      7,
+      0.0357
+    ],
+    [
+      4,
+      0.0355
+    ],
+    [
+      2,
+      0.0353
+    ],
+    [
+      18,
+      0.0351
+    ],
+    [
+      8,
+      0.0342
+    ],
+    [
+      5,
+      0.0341
+    ],
+    [
+      14,
+      0.0337
+    ]
+  ]
+}
