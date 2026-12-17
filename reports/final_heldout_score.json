@@ -1,0 +1,134 @@
+{
+  "submission\\preds.csv": {
+    "sha256": "5ff022dc95456ea49f7abd512765fbd4d542a1303d10708bc87062d34f4e8792",
+    "metrics": {
+      "n": 486,
+      "n_correct": 305,
+      "n_abstain": 111,
+      "n_invalid": 25,
+      "n_dangerous": 45,
+      "exact_match": 0.6275720164609053,
+      "exact_match_ci95": [
+        0.5837462963163162,
+        0.6693967605412474
+      ],
+      "cer": 0.04856333468231485,
+      "wer": 0.19708029197080293,
+      "invalid_rate": 0.051440329218107,
+      "dangerous_rate": 0.09259259259259259,
+      "dangerous_rate_ci95": [
+        0.06992010826779012,
+        0.12165529079999014
+      ],
+      "conditional_dangerous_rate": 0.6428571428571429,
+      "abstention_rate": 0.22839506172839505,
+      "coverage": 0.7716049382716049,
+      "selective_accuracy": 0.8133333333333334
+    },
+    "loose_exact_match": 0.6502057613168725,
+    "n_scored": 486,
+    "files_without_label": [],
+    "test_names_in_training_lexicon": 0.6502057613168725,
+    "em_seen": 0.8037974683544303,
+    "em_unseen": 0.3
+  },
+  "submission\\alternatives\\preds_raw.csv": {
+    "sha256": "c17d461cbec15953dc624694ac317035676c35fe6c07e72577682ddbea352f8b",
+    "metrics": {
+      "n": 486,
+      "n_correct": 344,
+      "n_abstain": 0,
+      "n_invalid": 93,
+      "n_dangerous": 49,
+      "exact_match": 0.7078189300411523,
+      "exact_match_ci95": [
+        0.6658830091697455,
+        0.7464951963562857
+      ],
+      "cer": 0.09249774028321783,
+      "wer": 0.30363636363636365,
+      "invalid_rate": 0.19135802469135801,
+      "dangerous_rate": 0.10082304526748971,
+      "dangerous_rate_ci95": [
+        0.07710612672172568,
+        0.13080108246589742
+      ],
+      "conditional_dangerous_rate": 0.34507042253521125,
+      "abstention_rate": 0.0,
+      "coverage": 1.0,
+      "selective_accuracy": 0.7078189300411523
+    },
+    "loose_exact_match": 0.7366255144032922,
+    "n_scored": 486,
+    "files_without_label": [],
+    "test_names_in_training_lexicon": 0.6502057613168725,
+    "em_seen": 0.8765822784810127,
+    "em_unseen": 0.3941176470588235
+  },
+  "submission\\alternatives\\preds_reward_v2.csv": {
+    "sha256": "a6bcd305eaada607c5dd47d10ff67c6f97edb34b65f09d249e95bdf9202e9b89",
+    "metrics": {
+      "n": 486,
+      "n_correct": 345,
+      "n_abstain": 44,
+      "n_invalid": 36,
+      "n_dangerous": 61,
+      "exact_match": 0.7098765432098766,
+      "exact_match_ci95": [
+        0.6680075292898819,
+        0.7484536287661101
+      ],
+      "cer": 0.05989847715736041,
+      "wer": 0.23373983739837398,
+      "invalid_rate": 0.07407407407407407,
+      "dangerous_rate": 0.12551440329218108,
+      "dangerous_rate_ci95": [
+        0.09896528303939107,
+        0.15793735650776053
+      ],
+      "conditional_dangerous_rate": 0.6288659793814433,
+      "abstention_rate": 0.09053497942386832,
+      "coverage": 0.9094650205761317,
+      "selective_accuracy": 0.7805429864253394
+    },
+    "loose_exact_match": 0.7386831275720165,
+    "n_scored": 486,
+    "files_without_label": [],
+    "test_names_in_training_lexicon": 0.6502057613168725,
+    "em_seen": 0.9018987341772152,
+    "em_unseen": 0.35294117647058826
+  },
+  "submission\\alternatives\\preds_threshold.csv": {
+    "sha256": "24a1f1a21baa8395f38d9a1d425c5ebd4b5f60435e702fb6e8358ed5362269e8",
+    "metrics": {
+      "n": 486,
+      "n_correct": 280,
+      "n_abstain": 135,
+      "n_invalid": 33,
+      "n_dangerous": 38,
+      "exact_match": 0.5761316872427984,
+      "exact_match_ci95": [
+        0.5317677999777374,
+        0.6193014436308087
+      ],
+      "cer": 0.054616384915474644,
+      "wer": 0.21354166666666666,
+      "invalid_rate": 0.06790123456790123,
+      "dangerous_rate": 0.07818930041152264,
+      "dangerous_rate_ci95": [
+        0.057493204041291573,
+        0.10550152731676377
+      ],
+      "conditional_dangerous_rate": 0.5352112676056338,
+      "abstention_rate": 0.2777777777777778,
+      "coverage": 0.7222222222222222,
+      "selective_accuracy": 0.7977207977207977
+    },
+    "loose_exact_match": 0.5987654320987654,
+    "n_scored": 486,
+    "files_without_label": [],
+    "test_names_in_training_lexicon": 0.6502057613168725,
+    "em_seen": 0.7310126582278481,
+    "em_unseen": 0.28823529411764703
+  }
+}
