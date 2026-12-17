@@ -1,0 +1,72 @@
+{
+  "tag": "trocr-small_zs_gray",
+  "model": "trocr",
+  "checkpoint": "models/trocr-small",
+  "variant": "gray",
+  "beams": 5,
+  "fp16": false,
+  "split": "val",
+  "n": 889,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "params_m": 61.6,
+  "load_s": 6.45,
+  "ocr_total_s": 117.89,
+  "ocr_ms_per_image": 132.6,
+  "cand_score_total_s": 62.98,
+  "peak_gpu_mem_mb": 314.1,
+  "torch": "2.5.1+cu124",
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "raw_metrics_strict": {
+    "n": 889,
+    "n_correct": 38,
+    "n_abstain": 0,
+    "n_invalid": 844,
+    "n_dangerous": 7,
+    "exact_match": 0.04274465691788527,
+    "exact_match_ci95": [
+      0.031298449757363116,
+      0.058125698938217375
+    ],
+    "cer": 0.5413113790061747,
+    "wer": 1.2554806070826308,
+    "invalid_rate": 0.9493813273340832,
+    "dangerous_rate": 0.007874015748031496,
+    "dangerous_rate_ci95": [
+      0.0038192650358999667,
+      0.016163674827117166
+    ],
+    "conditional_dangerous_rate": 0.008225616921269096,
+    "abstention_rate": 0.0,
+    "coverage": 1.0,
+    "selective_accuracy": 0.04274465691788527,
+    "ece": 0.527124968343973,
+    "brier": 0.3252434418767521,
+    "aurc": 0.9090916362461857
+  },
+  "raw_metrics_loose": {
+    "n": 889,
+    "n_correct": 91,
+    "n_abstain": 0,
+    "n_invalid": 788,
+    "n_dangerous": 10,
+    "exact_match": 0.10236220472440945,
+    "exact_match_ci95": [
+      0.08411629871080067,
+      0.12402991669851715
+    ],
+    "cer": 0.5413113790061747,
+    "wer": 1.2554806070826308,
+    "invalid_rate": 0.8863892013498312,
+    "dangerous_rate": 0.01124859392575928,
+    "dangerous_rate_ci95": [
+      0.00612125414780019,
+      0.020581802699013392
+    ],
+    "conditional_dangerous_rate": 0.012531328320802004,
+    "abstention_rate": 0.0,
+    "coverage": 1.0,
+    "selective_accuracy": 0.10236220472440945
+  }
+}
