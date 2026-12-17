@@ -1,0 +1,31 @@
+# Experiment profiles. Values here are the ones actually used for the reported runs
+# (local_gpu_gtx1650) or recommended for hardware that was not available (cloud_gpu).
+# Scripts take these as CLI flags; this file documents the exact settings per profile.
+
+seed: 1234
+
+profiles:
+  local_cpu:                      # any laptop, no CUDA - inference, evaluation, tests, RL experiments
+    device: cpu
+    predict: {batch_size: 1, num_beams: 5}
+    benchmark: {beams: 5, limit: 0}
+    notes: >
+      predict.py runs on CPU; TrOCR-small fine-tuning on CPU is impractical (hours per epoch).
+      RL / reward experiments are CPU-only by design (numpy).
+
+  local_gpu_gtx1650:              # used for every number in reports/ (4 GB VRAM, 7.4 GB RAM)
+    device: cuda
+    precision: fp32               # fp16 autocast measured 3.4x SLOWER on this GPU (experiments/bench_train_step.py)
+    env: {CUDA_MODULE_LOADING: LAZY}
+    trocr_small_finetune: {epochs: 10, bs: 8, grad_accum: 2, lr: 5.0e-5, warmup: 0.06, weight_decay: 0.01,
+                           peak_mem_mb: 2465, minutes_per_epoch: "7.3 (idle machine) - 12 (RAM pressure)"}
+    crnn: {epochs: 40, bs: 32, lr: 1.0e-3, input: [64, 256], peak_mem_mb: 2900}
+    benchmark: {beams: 5, batch_size: 1}
+    vlm: {florence2: fp32, qwen2vl_2b: "4-bit NF4, fp16 compute - 14 s/img, not viable"}
+
+  cloud_gpu:                      # Kaggle T4/P100 or Colab T4 (16 GB) - notebooks/*.ipynb
+    device: cuda
+    precision: fp16               # fast fp16 on T4/P100
+    trocr_base_finetune: {epochs: 10, bs: 8, grad_accum: 2, lr: 3.0e-5}
+    trocr_large_finetune: {epochs: 10, bs: 4, grad_accum: 4, lr: 2.0e-5}
+    qwen2vl_2b: {quantization: 4bit-nf4, max_pixels: 200704}
