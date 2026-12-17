@@ -1,0 +1,143 @@
+{
+  "strategy": "contiguous_id_block",
+  "val_fraction": 0.2,
+  "n_train": 3556,
+  "n_val": 889,
+  "train_id_range": [
+    2015,
+    5578
+  ],
+  "val_id_range": [
+    1116,
+    2014
+  ],
+  "near_dup_groups_multi": 26,
+  "near_dup_groups_moved_into_val_from_after_cutoff": 1,
+  "lexicon_full_size": 1142,
+  "lexicon_trainsplit_size": 850,
+  "val_unique_names": 395,
+  "val_samples_name_seen_in_train_split": 460,
+  "val_coverage_by_trainsplit_lexicon": 0.5174,
+  "val_samples_by_train_frequency": {
+    "unseen(0)": 429,
+    "rare(1-2)": 202,
+    "mid(3-9)": 187,
+    "frequent(>=10)": 71
+  },
+  "loose_key_collisions_full_lexicon": {
+    "neurob": [
+      "neuro b",
+      "neuro-b"
+    ],
+    "tab": [
+      "tab",
+      "tab.",
+      "tab:"
+    ],
+    "xincb": [
+      "xinc b",
+      "xinc-b"
+    ],
+    "inj": [
+      "inj",
+      "inj."
+    ],
+    "nexemups": [
+      "nexe mups",
+      "nexe-mups"
+    ],
+    "nalbun2": [
+      "nalbun - 2",
+      "nalbun 2",
+      "nalbun-2"
+    ],
+    "supp": [
+      "supp",
+      "supp."
+    ],
+    "calborald": [
+      "calboral d",
+      "calboral-d"
+    ],
+    "dona": [
+      "don a",
+      "don- a",
+      "don-a"
+    ],
+    "dexter60": [
+      "dexter 60",
+      "dexter.60"
+    ],
+    "calboraldx": [
+      "calboral dx",
+      "calboral-dx"
+    ],
+    "maxpro": [
+      "max pro",
+      "maxpro"
+    ],
+    "nexummups": [
+      "nexum mups",
+      "nexum-mups"
+    ],
+    "cap": [
+      "cap",
+      "cap."
+    ],
+    "zymefpro": [
+      "zymef pro",
+      "zymef-pro"
+    ],
+    "tabcalboral": [
+      "tab. calboral",
+      "tab.calboral"
+    ],
+    "arthamax": [
+      "arth a max",
+      "arth-a max"
+    ],
+    "aristovitb": [
+      "aristovit -b",
+      "aristovit-b"
+    ],
+    "tabneurob": [
+      "tab. neuro-b",
+      "tab. neuro.b"
+    ],
+    "zymetpro": [
+      "zymet pro",
+      "zymetpro"
+    ],
+    "coralcald": [
+      "coral cal d",
+      "coralcal-d"
+    ],
+    "lansomax": [
+      "lanso max",
+      "lansomax"
+    ],
+    "tabneuro": [
+      "tab. neuro",
+      "tab.neuro"
+    ],
+    "tabdona": [
+      "tab. don a",
+      "tab. don-a",
+      "tab.don-a"
+    ],
+    "uliv150": [
+      "uliv 150",
+      "uliv150"
+    ],
+    "voligelmax": [
+      "voligel max",
+      "voligel.max"
+    ],
+    "conitxr": [
+      "conit xr",
+      "conit-xr"
+    ]
+  },
+  "confusable_pairs_full_lexicon_d1": 181,
+  "confusable_pairs_full_lexicon_d2": 797
+}
